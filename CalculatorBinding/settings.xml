@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:interface xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:con="http://eviware.com/soapui/config" xsi:type="con:WsdlInterface" id="8141ceb4-f6ab-4b1d-baf4-2ffffbb4ff5e" lastUpdated="2026-02-24T21:06:06.160+05:30" wsaVersion="NONE" name="CalculatorBinding" type="wsdl" bindingName="{http://example.com/calculator}CalculatorBinding" soapVersion="1_1" anonymous="optional" definition="file:/C:/Users/sameera.vasista/Downloads/CalculatorService.wsdl">
+  <con:settings id="6ac63cee-43c4-46e8-8028-3a0365e18f5c">
+    <con:setting id="8141ceb4-f6ab-4b1d-baf4-2ffffbb4ff5efileName">CalculatorBinding</con:setting>
+  </con:settings>
+  <con:definitionCache type="TEXT" rootPart="file:\C:\Users\sameera.vasista\Downloads\CalculatorService.wsdl">
+    <con:part>
+      <con:url>file:\C:\Users\sameera.vasista\Downloads\CalculatorService.wsdl</con:url>
+      <con:content><![CDATA[<definitions targetNamespace="http://example.com/calculator" name="CalculatorService" xmlns="http://schemas.xmlsoap.org/wsdl/" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tns="http://example.com/calculator" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <types>
+    <xsd:schema targetNamespace="http://example.com/calculator">
+      <xsd:element name="AddRequest">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="a" type="xsd:int"/>
+            <xsd:element name="b" type="xsd:int"/>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+      <xsd:element name="AddResponse">
+        <xsd:complexType>
+          <xsd:sequence>
+            <xsd:element name="result" type="xsd:int"/>
+          </xsd:sequence>
+        </xsd:complexType>
+      </xsd:element>
+    </xsd:schema>
+  </types>
+  <message name="AddInput">
+    <part name="parameters" element="tns:AddRequest"/>
+  </message>
+  <message name="AddOutput">
+    <part name="parameters" element="tns:AddResponse"/>
+  </message>
+  <portType name="CalculatorPortType">
+    <operation name="Add">
+      <input message="tns:AddInput"/>
+      <output message="tns:AddOutput"/>
+    </operation>
+  </portType>
+  <binding name="CalculatorBinding" type="tns:CalculatorPortType">
+    <soap:binding style="document" transport="http://schemas.xmlsoap.org/soap/http"/>
+    <operation name="Add">
+      <soap:operation soapAction="http://example.com/calculator/Add"/>
+      <input>
+        <soap:body use="literal"/>
+      </input>
+      <output>
+        <soap:body use="literal"/>
+      </output>
+    </operation>
+  </binding>
+  <service name="CalculatorService">
+    <port name="CalculatorPort" binding="tns:CalculatorBinding">
+      <soap:address location="http://localhost:8080/CalculatorService"/>
+    </port>
+  </service>
+</definitions>]]></con:content>
+      <con:type>http://schemas.xmlsoap.org/wsdl/</con:type>
+    </con:part>
+  </con:definitionCache>
+  <con:endpoints>
+    <con:endpoint>http://localhost:8080/CalculatorService</con:endpoint>
+    <con:endpoint>http://localhost:9000</con:endpoint>
+  </con:endpoints>
+</con:interface>

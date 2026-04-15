@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:testSuite xmlns:con="http://eviware.com/soapui/config" id="3eca87fc-fe91-4f25-a6f0-83831213d62a" name="IDProduction">
+  <con:settings id="f99936d9-6daa-47df-9cec-ce4c12f1218f">
+    <con:setting id="3eca87fc-fe91-4f25-a6f0-83831213d62afileName">IDProduction</con:setting>
+  </con:settings>
+  <con:runType>SEQUENTIAL</con:runType>
+  <con:properties/>
+  <con:reportParameters/>
+</con:testSuite>

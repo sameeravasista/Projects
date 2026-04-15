@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:operation xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:con="http://eviware.com/soapui/config" id="9a5f58ea-b615-44df-92c4-5e792a654482" isOneWay="false" action="http://example.com/calculator/Add" name="Add" bindingOperationName="Add" type="Request-Response" inputName="" receivesAttachments="false" sendsAttachments="false">
+  <con:settings>
+    <con:setting id="9a5f58ea-b615-44df-92c4-5e792a654482fileName">Add</con:setting>
+  </con:settings>
+</con:operation>

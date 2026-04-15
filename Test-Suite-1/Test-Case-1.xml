@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:testCase xmlns:con="http://eviware.com/soapui/config" id="3b49c117-63fc-4ebd-bf52-2adfb198908b" discardOkResults="false" failOnError="false" failTestCaseOnErrors="true" keepSession="false" name="Test Case 1" searchProperties="true" timeout="0">
+  <con:settings>
+    <con:setting id="3b49c117-63fc-4ebd-bf52-2adfb198908bfileName">Test-Case-1</con:setting>
+  </con:settings>
+  <con:testStep type="WebHookTestStep" name="Webhook" id="7933d4e4-fbd4-4b7b-a96e-fe9936f008bc">
+    <con:settings/>
+    <con:config>
+      <path/>
+    </con:config>
+  </con:testStep>
+  <con:properties/>
+  <con:reportParameters/>
+</con:testCase>

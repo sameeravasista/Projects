@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:testCase xmlns:con="http://eviware.com/soapui/config" id="00e6ffd5-2cb8-4090-8431-6be7287c659f" discardOkResults="false" failOnError="false" failTestCaseOnErrors="true" keepSession="false" name="ActivityCodeIDProduction_BaggageProcessCode=T" searchProperties="true" timeout="0">
+  <con:settings>
+    <con:setting id="00e6ffd5-2cb8-4090-8431-6be7287c659ffileName">ActivityCodeIDProduction_BaggageProcessCode%3DT</con:setting>
+  </con:settings>
+  <con:testStep type="groovy" name="BagTag&amp;Date" id="b9c38289-40d6-42eb-831f-40bfff8862d8">
+    <con:settings/>
+    <con:config>
+      <script/>
+    </con:config>
+  </con:testStep>
+  <con:properties/>
+  <con:reportParameters/>
+</con:testCase>

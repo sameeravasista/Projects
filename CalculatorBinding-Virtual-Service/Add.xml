@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<con:mockOperation xmlns:con="http://eviware.com/soapui/config" name="Add" id="0bf3f026-34b0-4384-8c70-5ed257e3f009" interface="CalculatorBinding" operation="Add">
+  <con:settings>
+    <con:setting id="0bf3f026-34b0-4384-8c70-5ed257e3f009fileName">Add</con:setting>
+  </con:settings>
+  <con:defaultResponse>Response 1</con:defaultResponse>
+  <con:dispatchStyle>SEQUENCE</con:dispatchStyle>
+  <con:dispatchConfig/>
+  <con:dispatchXPath/>
+  <con:requestRouteScript/>
+  <con:response name="Response 1" id="2afa732b-6c7f-48c7-9e48-1837559bb176" httpResponseStatus="200" encoding="UTF-8" dataSource="">
+    <con:settings/>
+    <con:responseContent><![CDATA[<soapenv:Envelope xmlns:soapenv="http://schemas.xmlsoap.org/soap/envelope/" xmlns:cal="http://example.com/calculator">
+   <soapenv:Header/>
+   <soapenv:Body>
+      <cal:AddResponse>
+         <result>?</result>
+      </cal:AddResponse>
+   </soapenv:Body>
+</soapenv:Envelope>]]></con:responseContent>
+    <con:wsaConfig mustUnderstand="NONE" version="200508" action="http://example.com/calculator/Add"/>
+  </con:response>
+</con:mockOperation>
