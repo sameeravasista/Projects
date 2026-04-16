@@ -159,7 +159,7 @@
  <soapenv:Body>
  <sam:buy>
  <sessionid>${Test Request - login#Response#//sam:loginResponse[1]/sessionid[1]}</sessionid>
- <buystring>Item 5</buystring>
+ <buystring/>
  </sam:buy>
  </soapenv:Body>
 </soapenv:Envelope>]]></con:request>

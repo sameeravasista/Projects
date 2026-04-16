@@ -6,6 +6,7 @@ Simple-Test-Suite\Simple-Login-and-Logout-w.-Properties-Steps.xml
 Simple-Test-Suite\Simple-Login-and-Logout-Property-Expansion.xml
 Simple-Test-Suite\Simple-Login-and-Logout-and-Login-Again.xml
 Simple-Test-Suite\Simple-Search-Test-Case.xml
+Simple-Test-Suite\Test-Case-1.xml
 Test-Suite-fails-if-we-don%27t-get-faults\Test-Case---Invalid-Login.xml
 Test-Suite-fails-if-we-don%27t-get-faults\Test-Case---Invalid-Search.xml
 Test-Suite-fails-if-we-don%27t-get-faults\Test-Case---Searching-after-Logging-out-Load-Tests.xml

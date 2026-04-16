@@ -157,7 +157,7 @@
  <soapenv:Header/>
  <soapenv:Body>
  <sam:search>
- <sessionid>7552274023383888</sessionid>
+ <sessionid>1433832600579079</sessionid>
  <searchstring>Item 1</searchstring>
  </sam:search>
  </soapenv:Body>
@@ -194,7 +194,7 @@
  <soapenv:Header/>
  <soapenv:Body>
  <sam:logout>
- <sessionid>7552274023383888</sessionid>
+ <sessionid>1433832600579079</sessionid>
  </sam:logout>
  </soapenv:Body>
 </soapenv:Envelope>]]></con:request>
