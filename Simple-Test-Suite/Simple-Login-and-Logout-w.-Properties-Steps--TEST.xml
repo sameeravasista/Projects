@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<con:testCase xmlns:con="http://eviware.com/soapui/config" failOnError="true" failTestCaseOnErrors="true" keepSession="false" name="Simple Login and Logout w. Properties Steps" searchProperties="true" maxResults="0" id="fa5b070e-49dc-4439-ab6c-1439b26bf27e">
+<con:testCase xmlns:con="http://eviware.com/soapui/config" failOnError="true" failTestCaseOnErrors="true" keepSession="false" name="Simple Login and Logout w. Properties Steps- TEST" searchProperties="true" maxResults="0" id="fa5b070e-49dc-4439-ab6c-1439b26bf27e">
   <con:description>Test Case - Simple Login and Logout
 
                 This one is easy...
@@ -11,7 +11,7 @@
                 logout request..</con:description>
   <con:settings>
     <con:setting id="ReportTitle">Default Titlkjle</con:setting>
-    <con:setting id="fa5b070e-49dc-4439-ab6c-1439b26bf27efileName">Simple-Login-and-Logout-w.-Properties-Steps</con:setting>
+    <con:setting id="fa5b070e-49dc-4439-ab6c-1439b26bf27efileName">Simple-Login-and-Logout-w.-Properties-Steps--TEST</con:setting>
   </con:settings>
   <con:testStep type="VirtRunnerTestStep" name="Start Virt Service" id="00b2af04-6121-4c61-945c-d0a6587fe529">
     <con:settings/>
@@ -130,7 +130,7 @@
  <soapenv:Header/>
  <soapenv:Body>
  <sam:logout>
- <sessionid>2393479271173149</sessionid>
+ <sessionid>10420001083276331</sessionid>
  </sam:logout>
  </soapenv:Body>
 </soapenv:Envelope>]]></con:request>
